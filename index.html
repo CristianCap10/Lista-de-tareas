@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Todo app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+   <div class="imagen">
+  <main class="main">
+    <div class="content_box">
+      <div class="header_content">
+        <div class="box">
+          <h2 class="title">todo</h2>
+        </div><!--box-->
+
+        <form>
+            <input type="text" class="form_input" id="tarea" placeholder="Create a new Todo...">
+            <p class="error"></p>
+            <button type="button" class="aceptar" data-action="agregarTarea">Aceptar</button>
+        </form>
+      </div><!--header_content-->
+
+      <div class="contenedor_tareas">
+        <div class="box_mensaje">
+          <span class="title_mensaje">No hay tareas</span>
+        </div>
+        <div class="box_tareas" id="content_tareas">
+          <!-- <label class="grupo_tarea">
+            <div class="box_radio">
+              <input type="checkbox" class="form_check">
+              <span class="title_tarea">hacer la tarea</span>
+            </div>
+
+            <button type="button" class="actions">Cerrar</button> 
+          </label> -->
+        </div><!--box_tareas-->
+
+        <div class="content_actions">
+          <div class="box_action">
+            <span class="actions numero">0</span><span class="actions">Items left</span>
+          </div>
+
+          <div class="box_action">
+            <button type="button" class="actions active" data-action="todo">All</button>
+            <button type="button" class="actions" data-action="activa">Active</button>
+            <button type="button" class="actions" data-action="completadas">Completed</button>
+          </div>
+
+          <div class="box_action">
+             <button type="button" class="actions" data-action="eliminar">Clear Completed</button>
+          </div>
+        </div><!--content_actions-->
+      </div><!--contenedor_tareas-->
+    </div><!--content_box-->
+    
+  </main>
+
+  <div class="box_mensaje">
+      <span class="mensaje">dd</span>
+    </div>
+  </div>
+</body>
+  <script defer src="index.js"></script>
+</html>

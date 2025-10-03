@@ -1,0 +1,233 @@
+@charset "UTF-8";
+
+:root {
+  --Navy-950: hsl(235, 21%, 11%);
+--Navy-900: hsl(235, 24%, 19%);
+--Purple-300: hsl(234, 39%, 85%);
+--Purple-100 /*(hover)*/: hsl(236, 33%, 92%);
+--Purple-600: hsl(235, 16%, 43%);
+--Purple-700: hsl(233, 14%, 35%);
+--Purple-800: hsl(237, 14%, 26%);
+--Gray-600: hsl(236, 9%, 61%);
+--Blue-500: hsl(220, 98%, 61%);
+  
+  /* (Opcional) Aquí definimos las custom properties */
+
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    -webkit-animation: none !important;
+            animation: none !important;
+    -webkit-transition: none !important;
+    transition: none !important;
+  }
+}
+* , *::before , *::after{
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+  vertical-align: baseline;
+}
+*::before , *::after{
+  display: block;
+}
+img, picture, video, iframe, figure , canvas{
+  max-width: 100%;
+  width: 100%;
+  display: block;
+  height: initial;
+}
+a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  font-size: inherit;
+}
+p a {
+  display: inline;
+}
+li , menu, summary {
+  list-style: none;
+}
+ol{
+  counter-reset: revert;
+}
+html {
+  scroll-behavior: smooth;
+}
+h1, h2, h3, h4, h5, h6, p, span, a, strong, blockquote, i, b, u, em, mark, del, pre, code {
+  font:inherit;
+  line-height: 1em;
+  color: inherit;
+  text-decoration: none;
+  text-wrap: pretty;
+}
+mark{
+  background-color: transparent;
+}
+blockquote:before, blockquote:after, q:before, q:after {
+  content: "";
+  content: none;
+}
+form, input, textarea, select, button, label {
+  font:inherit;
+  hyphens: auto;
+  background-color: transparent;
+  color: inherit;
+  display: block;
+}
+textarea {
+  white-space: pre-wrap;
+}
+::placeholder {
+  color: unset;
+}
+button , label{
+  cursor: pointer;
+}
+table, tr, td , th, thead, tbody, tfoot{
+  border-collapse: collapse;
+  border-spacing: 0;
+  font:inherit;
+}
+svg {
+  width: 100%;
+  height: initial;
+  display: block;
+  fill: currentColor;
+}
+p svg{
+  display: inline;
+  width: initial;
+}
+body {
+  min-height: 100vh;
+  color:inherit;
+  font-family: "Josefin Sans", sans-serif;
+  background: var(--Purple-100);
+  line-height: 1.5em;
+  -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+          hyphens: auto;
+  font-smooth: always;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.imagen{
+    width: 100%;
+    height: 500px;
+    background: url('images/bg-desktop-light.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.content_box{
+    max-width: 550px;
+    width: 100%;
+}
+.box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+.title{
+    font-size: 3em;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.form_input{
+    width: 100%;
+    padding: 1rem;
+    outline: none;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background: #fff;
+    color: var(--Navy-900);
+    font-weight: 400;
+    border-radius: 8px;
+}
+.form_input::placeholder{
+    font-size: 1.2em;
+    color: var(--Gray-600);
+}
+.contenedor_tareas{
+    margin-top: 2rem;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background: #fff;
+    border-radius: 8px;
+}
+.grupo_tarea{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1.5px solid gray;
+}
+.box_radio{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.content_actions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    
+}
+.box_action{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+}
+.title_tarea{
+    font-size: 1.2em;
+    color: var(--Navy-900);
+}
+.actions{
+    color: var(--Gray-600);
+    font-weight: 400;
+}
+.active{
+    font-weight: 700;
+    color: var(--Blue-500);
+}
+.form_check{
+    width: 20px;
+    height: 20px;
+    border-radius: 100px;
+    appearance: none;
+    border: 1px solid gray;
+}
+.box_mensaje{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.title_mensaje{
+    font-size: 2em;
+}
+.error{
+  margin-top: .5rem;
+  font-size: 1.2em;
+  color: red;
+}
+.box_mensaje{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem;
+  background: red;
+  z-index: 1000;
+}
